@@ -1996,8 +1996,7 @@ footer[id],
   color: var(--color-white-82);
 }
 
-.site-footer__copyright,
-.site-footer__credit {
+.site-footer__copyright {
   margin: 0;
 }
 
