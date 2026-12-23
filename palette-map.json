@@ -1,0 +1,118 @@
+{
+  "project": "Madhu Spa – Massagem e Bem Estar | Massagem no Tatuapé",
+  "source": "c:\\Users\\Gabriel\\Desktop\\Madhu Spa – Massagem e Bem Estar _ Massagem no Tatuapé.html",
+  "policy": "Strict palette preservation. No new unrelated brand colors. Only exact original hex/RGB values plus controlled opacities and subtle dark-scrim gradients for WCAG AA contrast.",
+  "tokens": {
+    "primary": {
+      "name": "--color-primary",
+      "hex": "#f6a31c",
+      "rgb": "rgb(246, 163, 28)",
+      "overlays": [
+        "rgba(246, 163, 28, 0.2)",
+        "rgba(246, 163, 28, 0.5)",
+        "rgba(246, 163, 28, 0.75)"
+      ],
+      "source": "custom-css (:root --primary-color, headings, links, dividers, primary CTA, section overlays)",
+      "contrast_rule": "On #f6a31c backgrounds use #282828 bold text (~7.5:1 AAA). Do NOT use white text on raw #f6a31c (~2.1:1 fail). On #fcfcfc light backgrounds avoid small raw #f6a31c body text; use #282828/#333333 ink with #f6a31c accents/borders/dividers."
+    },
+    "primary_hover": {
+      "name": "--color-primary-hover",
+      "hex": "#f5531d",
+      "rgb": "rgb(245, 83, 29)",
+      "source": "custom-css (a:hover, .widget a:hover, .tagcloud a:hover)",
+      "contrast_rule": "Interactive hover/accent state; pair with #282828/#000000 or underline transitions on light backgrounds."
+    },
+    "secondary": {
+      "name": "--color-secondary",
+      "hex": "#d26e4b",
+      "rgb": "rgb(210, 110, 75)",
+      "source": "flatsome.css (.secondary, .button.secondary on header Agendar & hero Massagens)",
+      "contrast_rule": "Pair #d26e4b with subtle dark-scrim gradient linear-gradient(135deg, rgba(40,40,40,0.22), rgba(40,40,40,0.34)), #d26e4b for #ffffff text (>= 4.6:1 AA) or use #000000 text."
+    },
+    "header_tint": {
+      "name": "--color-header-tint",
+      "hex": "#8224e3",
+      "rgba": "rgba(130, 36, 227, 0.5)",
+      "source": "custom-css (.header-bg-color, .header-wrapper)",
+      "contrast_rule": "On scrolled header layer rgba(130, 36, 227, 0.5) over rgba(40, 40, 40, 0.82) with backdrop-filter: blur(12px) so #ffffff nav links exceed 7:1 contrast."
+    },
+    "bg_page": {
+      "name": "--color-bg-page",
+      "hex": "#fcfcfc",
+      "source": "custom-css (html, .absolute-footer)",
+      "contrast_rule": "Main light page background."
+    },
+    "white": {
+      "name": "--color-white",
+      "hex": "#ffffff",
+      "source": "global-styles / hero outline CTA / footer divider",
+      "contrast_rule": "Card surfaces, light text on dark surfaces, white outline button."
+    },
+    "surface_muted": {
+      "name": "--color-surface-muted",
+      "hex": "#f1f1f1",
+      "source": "custom-css (.header-bottom)",
+      "contrast_rule": "Secondary light neutral surface."
+    },
+    "chip_bg": {
+      "name": "--color-chip-bg",
+      "hex": "#e4e4e4",
+      "source": "inline (#ht-ctc-chat .ctc_chip)",
+      "contrast_rule": "Floating WhatsApp chip background."
+    },
+    "surface_dark": {
+      "name": "--color-surface-dark",
+      "hex": "#282828",
+      "rgb": "rgb(40, 40, 40)",
+      "source": "inline (#section_1608477315 background-color)",
+      "contrast_rule": "Dark section backdrop and high-contrast ink on #fcfcfc and #f6a31c."
+    },
+    "ink_dark": {
+      "name": "--color-ink-dark",
+      "hex": "#333333",
+      "source": "flatsome.css (.dark)",
+      "contrast_rule": "Dark heading/body ink on light backgrounds (>12:1 on #fcfcfc)."
+    },
+    "ink_muted": {
+      "name": "--color-ink-muted",
+      "hex": "#777777",
+      "aliases": {
+        "question_label": "#808080",
+        "whatsapp_chip_text": "#7f7d7d"
+      },
+      "source": "flatsome.css (body #777), inline (#808080 'Tem alguma dúvida?'), inline (#7f7d7d WhatsApp chip)",
+      "contrast_rule": "Keep #777777/#808080/#7f7d7d for reference/large or icon contexts; for normal body copy on #fcfcfc/#ffffff use #282828, #333333, or rgba(40, 40, 40, 0.78) to exceed WCAG AA 4.5:1."
+    },
+    "overlay_dark": {
+      "name": "--color-overlay-dark",
+      "rgba": "rgba(0, 0, 0, 0.5)",
+      "hex": "#000000",
+      "source": "inline (#banner-2120482599 .overlay)",
+      "contrast_rule": "Hero dark scrim and neutral black for overlays/shadows."
+    },
+    "alert": {
+      "name": "--color-alert",
+      "hex": "#ff0000",
+      "source": "inline (notice text accent)",
+      "contrast_rule": "Original inline notice accent."
+    },
+    "alert_ink": {
+      "name": "--color-alert-ink",
+      "hex": "#b20000",
+      "source": "global-styles (--wp--preset--color--alert)",
+      "contrast_rule": "WCAG AA/AAA readable alert text on #fcfcfc (~7.2:1)."
+    },
+    "whatsapp_gradient": {
+      "start": "--color-whatsapp-start: #20b038",
+      "end": "--color-whatsapp-end: #60d66a",
+      "source": "inline SVG linearGradient #htwaicona-chat-s4",
+      "contrast_rule": "Restricted strictly to WhatsApp SVG icon gradient."
+    }
+  },
+  "fonts": {
+    "editorial": "Cormorant Garamond (400, 500, 600, italic 400)",
+    "body_heading": "Lato (400, 700)",
+    "script_display": "Parisienne (400)",
+    "script_accent": "Courgette (400)"
+  }
+}

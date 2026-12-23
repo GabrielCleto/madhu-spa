@@ -1,0 +1,316 @@
+{
+  "brand": {
+    "name": "Madhu Spa",
+    "displayName": "MadhuSpa",
+    "tagline": "Massagem e Bem Estar",
+    "locationShort": "Tatuapé • São Paulo / SP",
+    "officialUrl": "https://madhuspa.com.br/",
+    "legalName": "Dk Spa estética",
+    "cnpj": "46923204/0001-03",
+    "copyrightYear": 2026,
+    "creditName": "Elizeu",
+    "creditUrl": "https://linktr.ee/websitesresponsivos",
+    "ethicsNotice": "Não oferecemos sexo e não há pornografia inserida no contexto das massagens oferecidas.",
+    "careersCta": "Estamos contratando novas Terapeutas."
+  },
+  "contact": {
+    "phoneFixed": "(11) 2506-6290",
+    "phoneFixedHref": "tel:+551125066290",
+    "whatsappNumber": "551125066290",
+    "whatsappUrl": "https://api.whatsapp.com/send?phone=551125066290",
+    "whatsappPrefilled": "Olá! Gostaria de fazer um Agendamento.",
+    "phoneMobile": "(11) 9 4114-5656",
+    "phoneMobileHref": "tel:+5511941145656",
+    "email": "dkspaestetica@gmail.com",
+    "emailHref": "mailto:dkspaestetica@gmail.com",
+    "address": "Rua Emílio Mallet, 219 – Tatuapé, São Paulo / SP",
+    "cep": "03320-000",
+    "hoursWeek": "De Segunda à Sexta: das 09:00 às 20:30",
+    "hoursSaturday": "Sábados: das 10:00 às 19:00",
+    "googleMapsEmbed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.580853461899!2d-46.57382578502245!3d-23.547573284689705!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce5e9502029351%3A0xfdaade04ef4d3a84!2sR.+Em%C3%ADlio+Mallet%2C+219+-+Tatuap%C3%A9%2C+S%C3%A3o+Paulo+-+SP%2C+03320-000!5e0!3m2!1spt-BR!2sbr!4v1548894486933",
+    "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=Rua+Em%C3%ADlio+Mallet,+219+-+Tatuap%C3%A9,+S%C3%A3o+Paulo+-+SP,+03320-000"
+  },
+  "navigation": [
+    { "label": "Home", "href": "index.html", "officialUrl": "https://madhuspa.com.br/" },
+    { "label": "Massagens", "href": "massagens.html", "officialUrl": "https://madhuspa.com.br/massagens/" },
+    { "label": "Terapeutas", "href": "terapeutas.html", "officialUrl": "https://madhuspa.com.br/terapeutas/" },
+    { "label": "A MadhuSpa", "href": "a-madhuspa.html", "officialUrl": "https://madhuspa.com.br/a-madhuspa/" },
+    { "label": "Contato e Localização", "href": "contato-e-localizacao.html", "officialUrl": "https://madhuspa.com.br/contato-e-localizacao/" }
+  ],
+  "secondaryLinks": [
+    { "label": "Trabalhe Conosco", "href": "trabalhe-conosco.html", "officialUrl": "https://madhuspa.com.br/trabalhe-conosco/" },
+    { "label": "Política de Privacidade", "href": "politica-de-privacidade.html", "officialUrl": "https://madhuspa.com.br/politica-de-privacidade/" }
+  ],
+  "facilities": {
+    "headline": "Madhu Spa um espaço de massagem diferenciado, acolhedor e discreto.",
+    "subhead": "Você terá a sua disposição:",
+    "pillars": [
+      {
+        "index": "01",
+        "title": "Duchas individuais e salas climatizadas",
+        "description": "Duchas individuais, salas climatizadas com ambiente sonorizado, toalhas e lençóis higienizadas direto com o toalheiro;"
+      },
+      {
+        "index": "02",
+        "title": "Futon à luz de velas",
+        "description": "Todas as massagens são realizadas em um futon à luz de velas;"
+      },
+      {
+        "index": "03",
+        "title": "Estacionamento no local",
+        "description": "Estacionamento no local;"
+      },
+      {
+        "index": "04",
+        "title": "Ambiente discreto",
+        "description": "Ambiente discreto;"
+      },
+      {
+        "index": "05",
+        "title": "Terapeutas qualificadas",
+        "description": "Terapeutas qualificadas, para te atender com excelência."
+      }
+    ],
+    "galleryHint": "Clique sobre a foto para ampliar",
+    "gallery": [
+      { "src": "assets/espaco/espaco-01.jpeg", "alt": "Ambiente interno do Madhu Spa no Tatuapé — imagem 01", "caption": "Espaço Madhu Spa · 01" },
+      { "src": "assets/espaco/espaco-07.jpeg", "alt": "Ambiente interno do Madhu Spa no Tatuapé — imagem 02", "caption": "Espaço Madhu Spa · 02" },
+      { "src": "assets/espaco/espaco-08.jpeg", "alt": "Ambiente interno do Madhu Spa no Tatuapé — imagem 03", "caption": "Espaço Madhu Spa · 03" },
+      { "src": "assets/espaco/espaco-09.jpeg", "alt": "Ambiente interno do Madhu Spa no Tatuapé — imagem 04", "caption": "Espaço Madhu Spa · 04" },
+      { "src": "assets/espaco/espaco-10.jpeg", "alt": "Ambiente interno do Madhu Spa no Tatuapé — imagem 05", "caption": "Espaço Madhu Spa · 05" },
+      { "src": "assets/espaco/espaco-11.jpeg", "alt": "Ambiente interno do Madhu Spa no Tatuapé — imagem 06", "caption": "Espaço Madhu Spa · 06" }
+    ]
+  },
+  "therapists": {
+    "tagline": "Massagem e bem estar!",
+    "headline": "Terapeutas Qualificadas para te atender com excelência!",
+    "banner": "assets/terapeutas/banner-terapeutas.jpg",
+    "items": [
+      { "index": "01", "name": "Eli", "roleTitle": "Depiladora Eli", "roleLabel": "Depiladora", "category": "depilacao", "img": "assets/terapeutas/eli.jpg", "alt": "Depiladora Eli — Madhu Spa Tatuapé" },
+      { "index": "02", "name": "Vivi", "roleTitle": "Terapeuta Vivi", "roleLabel": "Massoterapeuta", "category": "massoterapeuta", "img": "assets/terapeutas/vivi.jpg", "alt": "Terapeuta Vivi — Madhu Spa Tatuapé" },
+      { "index": "03", "name": "Bia", "roleTitle": "Terapeuta Bia", "roleLabel": "Massoterapeuta", "category": "massoterapeuta", "img": "assets/terapeutas/bia.jpg", "alt": "Terapeuta Bia — Madhu Spa Tatuapé" },
+      { "index": "04", "name": "Nicoli", "roleTitle": "Terapeuta Nicoli", "roleLabel": "Massoterapeuta", "category": "massoterapeuta", "img": "assets/terapeutas/nicoli.jpg", "alt": "Terapeuta Nicoli — Madhu Spa Tatuapé" },
+      { "index": "05", "name": "Valentina", "roleTitle": "Terapeuta Valentina", "roleLabel": "Massoterapeuta", "category": "massoterapeuta", "img": "assets/terapeutas/valentina.jpg", "alt": "Terapeuta Valentina — Madhu Spa Tatuapé" },
+      { "index": "06", "name": "Laura", "roleTitle": "Terapeuta Laura", "roleLabel": "Massoterapeuta", "category": "massoterapeuta", "img": "assets/terapeutas/laura.jpg", "alt": "Terapeuta Laura — Madhu Spa Tatuapé" },
+      { "index": "07", "name": "Catarina", "roleTitle": "Terapeuta Catarina", "roleLabel": "Massoterapeuta", "category": "massoterapeuta", "img": "assets/terapeutas/catarina.jpg", "alt": "Terapeuta Catarina — Madhu Spa Tatuapé" },
+      { "index": "08", "name": "Sara", "roleTitle": "Terapeuta Sara", "roleLabel": "Massoterapeuta", "category": "massoterapeuta", "img": "assets/terapeutas/sara.jpg", "alt": "Terapeuta Sara — Madhu Spa Tatuapé" },
+      { "index": "09", "name": "Alice", "roleTitle": "Terapeuta Secreta Alice", "roleLabel": "Massoterapeuta · Secreta", "category": "massoterapeuta", "img": "assets/terapeutas/alice-secreta.jpg", "alt": "Terapeuta Secreta Alice — Madhu Spa Tatuapé" }
+    ]
+  },
+  "therapies": [
+    {
+      "index": "01",
+      "slug": "depilacao-masculina-em-sao-paulo",
+      "href": "terapias/depilacao-masculina-em-sao-paulo.html",
+      "officialUrl": "https://madhuspa.com.br/depilacao-masculina-em-sao-paulo/",
+      "title": "Depilação Masculina em São Paulo",
+      "category": "depilacao",
+      "categoryLabel": "Depilação",
+      "img": "assets/depilacao-masculina-sp.jpg",
+      "alt": "Depilação Masculina em São Paulo no Madhu Spa",
+      "excerpt": "Conforto, higiene e atendimento profissional em ambiente climatizado, seguro e discreto no Tatuapé.",
+      "sections": [
+        {
+          "heading": "Depilação Masculina com Privacidade e Qualidade",
+          "paragraphs": [
+            "A depilação masculina faz parte da rotina de homens que valorizam a higiene, o conforto, a praticidade e uma aparência bem cuidada. Na Madhu Spa, oferecemos um atendimento discreto, realizado por profissionais experientes, em um ambiente climatizado, seguro e preparado para proporcionar a melhor experiência.",
+            "Seja para fins estéticos, esportivos ou simplesmente para aumentar o conforto no dia a dia, nossa equipe utiliza técnicas que garantem eficiência, segurança e o máximo cuidado com sua pele."
+          ]
+        },
+        {
+          "heading": "Benefícios da Depilação Masculina",
+          "list": [
+            "Pele mais limpa e agradável.",
+            "Maior sensação de conforto no dia a dia.",
+            "Redução da transpiração e dos odores.",
+            "Diminuição de pelos encravados.",
+            "Melhor definição muscular e valorização da estética corporal.",
+            "Maior praticidade para esportistas.",
+            "Procedimento realizado com segurança e discrição."
+          ]
+        },
+        {
+          "heading": "Por que escolher a Madhu Spa?",
+          "list": [
+            "Ambiente discreto e confortável.",
+            "Atendimento com hora marcada.",
+            "Profissionais experientes.",
+            "Materiais higienizados e descartáveis.",
+            "Equipamentos que auxiliam na prevenção de foliculite.",
+            "Localização de fácil acesso no Tatuapé."
+          ]
+        },
+        {
+          "heading": "Agende sua Depilação Masculina",
+          "paragraphs": [
+            "Se você procura depilação masculina no Tatuapé, depilação masculina em São Paulo ou deseja um atendimento profissional em um ambiente reservado, a Madhu Spa está pronta para receber você.",
+            "Entre em contato, escolha o método ideal e descubra como é possível conquistar uma pele mais limpa, confortável e bem cuidada com total privacidade."
+          ]
+        }
+      ]
+    },
+    {
+      "index": "02",
+      "slug": "massagem-com-pedras-quentes",
+      "href": "terapias/massagem-com-pedras-quentes.html",
+      "officialUrl": "https://madhuspa.com.br/massagem-com-pedras-quentes/",
+      "title": "Massagem com Pedras Quentes",
+      "category": "massagens",
+      "categoryLabel": "Massagem",
+      "img": "assets/madhuspa_blog_massagem_relaxante_002.jpg",
+      "alt": "Massagem com Pedras Quentes no Madhu Spa",
+      "excerpt": "Pedras quentes se difere dos outros tipos de massagem por promover o relaxamento profundo e muito intenso de quem a recebe.",
+      "sections": [
+        {
+          "heading": "Relaxamento profundo e reequilíbrio",
+          "paragraphs": [
+            "Pedras quentes se difere dos outros tipos de massagem por promover o relaxamento profundo e muito intenso de quem a recebe. Primeiro aplicamos óleo no local a ser manipulado e, em seguida, começa a massagem propriamente dita com o manuseio das pedras.",
+            "O procedimento começa nos pés, na sequência, são massageadas as pernas, o abdome e a face. Ao final, o profissional posiciona as pedras em cima dos chakras permitindo a troca de energias."
+          ]
+        },
+        {
+          "heading": "Benefícios para o corpo e emoções",
+          "paragraphs": [
+            "Benefícios para o corpo, os ganhos são o relaxamento muscular profundo, a melhora das articulações, alongamento, liberação da tensão muscular, diminuição ou cura de dores e controle do estresse e ansiedade.",
+            "Do ponto de vista emocional, a terapia promove o reequilíbrio energético o que permite a liberação de sentimentos e emoções retidas, promovendo a “cura emocional”."
+          ]
+        }
+      ]
+    },
+    {
+      "index": "03",
+      "slug": "massagem-relaxante",
+      "href": "terapias/massagem-relaxante.html",
+      "officialUrl": "https://madhuspa.com.br/massagem-relaxante/",
+      "title": "Massagem Relaxante",
+      "category": "massagens",
+      "categoryLabel": "Massagem",
+      "img": "assets/madhuspa_blog_massagem_relaxante.jpg",
+      "alt": "Massagem Relaxante no Madhu Spa",
+      "excerpt": "A massagem relaxante proporciona o alívio do stress e das dores. São realizadas manobras terapêuticas específicas.",
+      "sections": [
+        {
+          "heading": "Manobras terapêuticas e bem-estar",
+          "paragraphs": [
+            "A massagem relaxante proporciona o alívio do stress e das dores. São realizadas manobras terapêuticas específicas como amassamento, deslizamentos e percussões.",
+            "A massagem relaxante tem o intuito de melhorar a circulação sanguínea, aumentar o fluxo de nutrientes, além de aliviar a dor e facilitar a atividade muscular; proporcionando reduções significativas nos níveis do hormônio do stress (cortisol) e provocando elevações no hormônio associado ao contentamento e à confiança que provocam a sensação de bem-estar e relaxamento."
+          ]
+        }
+      ]
+    },
+    {
+      "index": "04",
+      "slug": "massagem-a-4-maos",
+      "href": "terapias/massagem-a-4-maos.html",
+      "officialUrl": "https://madhuspa.com.br/massagem-a-4-maos/",
+      "title": "Massagem a 4 mãos",
+      "category": "massagens",
+      "categoryLabel": "Massagem",
+      "img": "assets/madhuspa_blog_massagem_a_4_maos.jpg",
+      "alt": "Massagem a 4 mãos sincronizada no Madhu Spa",
+      "excerpt": "Realizada por duas massoterapeutas simultaneamente, lado direito e esquerdo, proporcionando duplo relaxamento.",
+      "sections": [
+        {
+          "heading": "Experiência simultânea em dobro",
+          "paragraphs": [
+            "A massagem a quatro mãos é realizada por duas massoterapeutas, que trabalham simultaneamente, lado direito e esquerdo, proporcionando duplo relaxamento, pois trabalha os dois lados do cérebro.",
+            "O aproveitamento de todos os movimentos é mais intenso, com isso o nível de relaxamento muscular aumenta.",
+            "Com a massagem a quatro mãos, o cliente tem uma massagem “em dobro”, assim como todos os seus benefícios."
+          ]
+        }
+      ]
+    },
+    {
+      "index": "05",
+      "slug": "massagem-indiana",
+      "href": "terapias/massagem-indiana.html",
+      "officialUrl": "https://madhuspa.com.br/massagem-indiana/",
+      "title": "Massagem Indiana",
+      "category": "massagens",
+      "categoryLabel": "Massagem",
+      "img": "assets/madhuspa_blog_massagem_indiana.jpg",
+      "alt": "Massagem Indiana no Madhu Spa",
+      "excerpt": "A técnica de massagem tem como princípio despertar sua energia, agindo diretamente no campo emocional e energia vital.",
+      "sections": [
+        {
+          "heading": "Energia vital e autoconhecimento",
+          "paragraphs": [
+            "A técnica de massagem tem como princípio despertar sua energia, agindo diretamente no campo emocional e ajudando a se conectar com sua energia vital.",
+            "Por meio de estímulos corporais que expandem a energia a massagem desenvolve o lado terapêutico do contentamento. Ela tem poder de provocar estímulos inéditos no corpo e, por isso, quebra vários paradigmas.",
+            "A prática veio do ensinamento que surgiu na Índia e recebeu a influência de várias religiões, culturas e correntes filosóficas, algo bastante amplo que tem como prioridade desenvolver o autoconhecimento. Em poucas palavras, ele permite que a evolução espiritual seja alcançada através do deleitamento."
+          ]
+        }
+      ]
+    },
+    {
+      "index": "06",
+      "slug": "depilacao-masculina",
+      "href": "terapias/depilacao-masculina.html",
+      "officialUrl": "https://madhuspa.com.br/depilacao-masculina/",
+      "title": "Depilação Masculina",
+      "category": "depilacao",
+      "categoryLabel": "Depilação",
+      "img": "assets/madhuspa_blog_depilacao_masculina.jpg",
+      "alt": "Depilação Masculina no Madhu Spa",
+      "excerpt": "Métodos com cera quente ou máquina elétrica em sala climatizada, com aparelho de alta frequência anti-foliculite.",
+      "sections": [
+        {
+          "heading": "Métodos disponíveis na Madhu Spa",
+          "paragraphs": [
+            "A depilação masculina deixou de ser um tabu para se tornar uma tendência entre os homens que são vaidosos, bonitos e charmosos!",
+            "Na Madhu Spa você encontra os seguintes métodos de depilação masculina:"
+          ],
+          "list": [
+            "Cera quente: é o método mais tradicional de depilação que existe, ela arranca os pelos pela raiz.",
+            "Máquina elétrica: é a forma mais simples de se fazer a depilação masculina (o pelo não é retirado pela raiz)."
+          ]
+        },
+        {
+          "heading": "Cuidado, higiene e alta frequência",
+          "paragraphs": [
+            "Na Madhu Spa você encontra materiais higienizados e de qualidade.",
+            "A sua depilação será feita em uma sala climatizada, para um melhor resultado, trabalhamos com um aparelho de alta frequência.",
+            "Esse aparelho fechará os poros evitando a foliculite e pelos encravados."
+          ]
+        }
+      ]
+    }
+  ],
+  "privacy": {
+    "intro": "Esta Política de Privacidade descreve como o Madhu Spa (Dk Spa estética — CNPJ: 46923204/0001-03) trata informações fornecidas por visitantes e clientes em https://madhuspa.com.br/.",
+    "sections": [
+      {
+        "heading": "Quem somos",
+        "paragraphs": [
+          "O endereço oficial do nosso site é https://madhuspa.com.br/, operado por Dk Spa estética (CNPJ: 46923204/0001-03), localizada na Rua Emílio Mallet, 219 – Tatuapé, São Paulo / SP. Contato: dkspaestetica@gmail.com."
+        ]
+      },
+      {
+        "heading": "Quais dados pessoais coletamos e por quê",
+        "paragraphs": [
+          "Quando visitantes enviam mensagens ou deixam comentários, coletamos apenas os dados informados voluntariamente (como nome, contato ou mensagem) para retorno de atendimento e prevenção de spam.",
+          "Nos formulários de pré-agendamento e candidatura deste site estático, os dados digitados não são armazenados em servidores próprios: a mensagem é montada localmente no navegador para envio direto via WhatsApp ou e-mail."
+        ]
+      },
+      {
+        "heading": "Cookies e mídia incorporada",
+        "paragraphs": [
+          "O site pode exibir conteúdos incorporados de terceiros (como Google Maps na página de Contato e Localização e Google Fonts). Esses serviços externos seguem suas próprias políticas de privacidade e podem utilizar cookies técnicos.",
+          "Você pode gerenciar ou bloquear cookies diretamente nas configurações do seu navegador."
+        ]
+      },
+      {
+        "heading": "Por quanto tempo mantemos seus dados",
+        "paragraphs": [
+          "Conversas e solicitações enviadas por WhatsApp ou e-mail são mantidas apenas pelo tempo necessário ao atendimento, agendamento ou cumprimento de obrigações legais e administrativas."
+        ]
+      },
+      {
+        "heading": "Quais são seus direitos sobre seus dados",
+        "paragraphs": [
+          "Em conformidade com a LGPD, você pode solicitar confirmação de tratamento, acesso, correção ou exclusão de dados pessoais mantidos para contato entrando em contato pelo e-mail dkspaestetica@gmail.com ou pelo telefone (11) 2506-6290."
+        ]
+      }
+    ]
+  }
+}
